@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Assignment - All Tasks</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>jQuery Assignment - All Tasks</h1>
+            <p>Student: [Akbota] | Group: [SE-2431]</p>
+        </header>
+
+        <!-- Task 0: jQuery Setup -->
+        <section class="task" id="task0">
+            <h2>Task 0: jQuery Setup</h2>
+            <p>Check browser console for "jQuery is ready!" message</p>
+            <button id="testConsole">Test Console</button>
+        </section>
+
+        <!-- Task 1: Selectors & CSS -->
+        <section class="task" id="task1">
+            <h2>Task 1: Selectors & CSS</h2>
+            
+            <div id="myId">This is an element with ID</div>
+            <div class="myClass">This is an element with Class</div>
+            <p class="task1-p">This is a paragraph element</p>
+            
+            <button id="changeText">Change Text</button>
+            <button id="changeHTML">Change HTML</button>
+            <button id="changeCSS">Change CSS Styles</button>
+            <button id="resetTask1">Reset</button>
+        </section>
+
+        <!-- Task 2: Visibility Methods -->
+        <section class="task" id="task2">
+            <h2>Task 2: Visibility Methods</h2>
+            
+            <div id="targetParagraph">
+                This paragraph will be hidden and shown using jQuery methods.
+            </div>
+            
+            <button id="hideBtn">Hide</button>
+            <button id="showBtn">Show</button>
+            <button id="toggleBtn">Toggle</button>
+        </section>
+
+        <!-- Task 3: Fade Methods -->
+        <section class="task" id="task3">
+            <h2>Task 3: Fade Methods</h2>
+            
+            <img id="fadeImage" src="https://picsum.photos/400/250" alt="Sample Image">
+            
+            <div>
+                <button id="fadeInBtn">Fade In</button>
+                <button id="fadeOutBtn">Fade Out</button>
+                <button id="fadeToggleBtn">Fade Toggle</button>
+            </div>
+        </section>
+
+        <!-- Task 4: Slide Methods -->
+        <section class="task" id="task4">
+            <h2>Task 4: Slide Methods</h2>
+            
+            <button id="slideToggleBtn">Toggle Panel</button>
+            <div id="slidePanel">
+                <p>This is a collapsible panel that slides up and down.</p>
+                <p>You can put any content here!</p>
+            </div>
+        </section>
+
+        <!-- Task 5: Add & Remove Elements -->
+        <section class="task" id="task5">
+            <h2>Task 5: Add & Remove Elements</h2>
+            
+            <ul id="itemList">
+                <li>Initial Item 1</li>
+                <li>Initial Item 2</li>
+            </ul>
+            
+            <button id="addItem">Add Item</button>
+            <button id="removeItem">Remove Last Item</button>
+            <button id="prependItem">Prepend Item</button>
+        </section>
+
+        <!-- Task 6: Modifying Attributes -->
+        <section class="task" id="task6">
+            <h2>Task 6: Modifying Attributes</h2>
+            
+            <img id="changeableImage" src="https://picsum.photos/300/200?image=0" alt="Image 1">
+            <br>
+            <a id="changeableLink" href="https://www.google.com">Visit Google</a>
+            
+            <div>
+                <button id="changeImage">Change Image</button>
+                <button id="changeLink">Change Link to YouTube</button>
+            </div>
+        </section>
+
+        <!-- Task 7: Form Interaction -->
+        <section class="task" id="task7">
+            <h2>Task 7: Form Interaction</h2>
+            
+            <form id="userForm">
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                </div>
+            </form>
+            
+            <div id="liveOutput">
+                <h3>Live Output:</h3>
+                <p id="nameOutput">Name: Not entered</p>
+                <p id="emailOutput">Email: Not entered</p>
+            </div>
+        </section>
+
+        <!-- Task 8: Basic Animation -->
+        <section class="task" id="task8">
+            <h2>Task 8: Basic Animation</h2>
+            
+            <div id="animatedBox"></div>
+            <button id="animateBox">Animate Box</button>
+            <button id="resetBox">Reset Box</button>
+        </section>
+
+        <!-- Task 9: Sequential Animations -->
+        <section class="task" id="task9">
+            <h2>Task 9: Sequential Animations</h2>
+            
+            <div id="sequentialBox"></div>
+            <button id="startSequence">Start Sequence</button>
+        </section>
+
+        <!-- Task 10: Combined Animation -->
+        <section class="task" id="task10">
+            <h2>Task 10: Combined Animation</h2>
+            
+            <div id="combinedBox"></div>
+            <button id="startCombined">Start Combined Animation</button>
+        </section>
+
+        <!-- Task 11: Mini Project - Image Gallery -->
+        <section class="task" id="task11">
+            <h2>Task 11: Mini Project - Image Gallery</h2>
+            
+            <div class="gallery">
+                <div class="thumbnails">
+                    <img src="https://picsum.photos/100/100?image=100" alt="Thumb 1">
+                    <img src="https://picsum.photos/100/100?image=200" alt="Thumb 2">
+                    <img src="https://picsum.photos/100/100?image=300" alt="Thumb 3">
+                    <img src="https://picsum.photos/100/100?image=400" alt="Thumb 4">
+                </div>
+                <div class="main-image">
+                    <img id="mainGalleryImage" src="https://picsum.photos/400/300?image=100" alt="Main Image">
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
